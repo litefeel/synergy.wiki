@@ -1,1 +1,4 @@
-Welcome to the synergy wiki!
+# Popular
+* [[Compiling]]
+* [[Command Line]]
+* [[Text Config]]
